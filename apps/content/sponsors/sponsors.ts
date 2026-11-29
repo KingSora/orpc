@@ -355,6 +355,15 @@ export default [
     "tierLevel": 1
   },
   {
+    "name": "Laduni",
+    "login": "laduni",
+    "avatar": "https://images.opencollective.com/laduni/avatar/460.png",
+    "link": "https://opencollective.com/laduni?ref=middleapi&utm_source=middleapi&utm_medium=sponsor",
+    "rel": "sponsored",
+    "tierTitle": "Backer",
+    "tierLevel": 1
+  },
+  {
     "name": "UsageRail",
     "login": "usagerail",
     "avatar": "https://avatars.githubusercontent.com/u/347653714?v=4",
@@ -728,15 +737,6 @@ export default [
     "login": "nexa-ca",
     "avatar": "https://avatars.githubusercontent.com/u/199146462?v=4",
     "link": "https://github.com/nexa-ca?ref=middleapi&utm_source=middleapi&utm_medium=sponsor",
-    "rel": "sponsored",
-    "tierTitle": "Past Sponsor",
-    "tierLevel": 0
-  },
-  {
-    "name": "Laduni",
-    "login": "laduni",
-    "avatar": "https://images.opencollective.com/laduni/avatar/460.png",
-    "link": "https://opencollective.com/laduni?ref=middleapi&utm_source=middleapi&utm_medium=sponsor",
     "rel": "sponsored",
     "tierTitle": "Past Sponsor",
     "tierLevel": 0
